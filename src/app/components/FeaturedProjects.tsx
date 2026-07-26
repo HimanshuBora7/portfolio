@@ -17,7 +17,7 @@ const projects = [
     description: "Marketplace & forum for uni students",
     tech: ["React", "Next.js", "Supabase", "JS"],
     links: {
-      demo: undefined,
+      demo: "ditconnect.vercel.app",
       github: "https://github.com/HimanshuBora7/project-nova",
       caseStudy: undefined,
     },
